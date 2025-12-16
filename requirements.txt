@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+imutils
+numpy
+pillow
+pygame
